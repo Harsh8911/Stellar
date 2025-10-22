@@ -13,7 +13,9 @@ function LayoutWithNav({ children }: { children: React.ReactNode }) {
     <div className="relative min-h-screen overflow-hidden flex flex-col">
       <StarfieldBackground />
       <Header />
-      <main className="relative z-10 flex-1">{children}</main>
+      <main className="relative z-10 flex-1">{children}
+        
+      </main>
       <Footer />
     </div>
   );
